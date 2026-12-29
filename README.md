@@ -3,9 +3,7 @@ Welcome to my github!
 
 Currently I'm learning about C++ 
 
-Reading a tour of C++
-
-Working on a chess engine in C++
+Working on my C++ chess engine
 
 Finishing my Computer Engineering degree at Illinois (May 2027)
 
