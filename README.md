@@ -1,7 +1,7 @@
 Welcome to my github!
 ---
 
-Currently I'm learning about C++ 
+Currently exploring systems and performance in c++
 
 Working on my C++ chess engine
 
